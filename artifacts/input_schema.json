@@ -1,0 +1,161 @@
+{
+  "gender": {
+    "type": "category",
+    "options": [
+      "Female",
+      "Male"
+    ],
+    "default": "Male"
+  },
+  "SeniorCitizen": {
+    "type": "number",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0,
+    "integer": true
+  },
+  "Partner": {
+    "type": "category",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "Dependents": {
+    "type": "category",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "tenure": {
+    "type": "number",
+    "min": 0.0,
+    "max": 72.0,
+    "default": 1,
+    "integer": true
+  },
+  "PhoneService": {
+    "type": "category",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "default": "Yes"
+  },
+  "MultipleLines": {
+    "type": "category",
+    "options": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "InternetService": {
+    "type": "category",
+    "options": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "default": "Fiber optic"
+  },
+  "OnlineSecurity": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "OnlineBackup": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "DeviceProtection": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "TechSupport": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "StreamingTV": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "StreamingMovies": {
+    "type": "category",
+    "options": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "default": "No"
+  },
+  "Contract": {
+    "type": "category",
+    "options": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "default": "Month-to-month"
+  },
+  "PaperlessBilling": {
+    "type": "category",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "default": "Yes"
+  },
+  "PaymentMethod": {
+    "type": "category",
+    "options": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ],
+    "default": "Electronic check"
+  },
+  "MonthlyCharges": {
+    "type": "number",
+    "min": 18.4,
+    "max": 118.75,
+    "default": 70.5,
+    "integer": false
+  },
+  "TotalCharges": {
+    "type": "number",
+    "min": 0.0,
+    "max": 8684.8,
+    "default": 1394.925,
+    "integer": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model": "V2 XGBoost - Sigmoid",
+  "threshold": 0.34332330109969644,
+  "metrics": {
+    "Accuracy": 0.7707594038325053,
+    "Precision": 0.5504950495049505,
+    "Recall": 0.7433155080213903,
+    "F1": 0.6325369738339022,
+    "ROC-AUC": 0.8455242966751919,
+    "Average Precision": 0.6642256789534936
+  },
+  "calibration": "Sigmoid",
+  "cost_threshold": 0.0847151263776959
+}

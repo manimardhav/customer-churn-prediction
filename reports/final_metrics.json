@@ -1,0 +1,26 @@
+{
+    "model": "Tuned XGBoost",
+    "threshold": 0.4935532212257385,
+    "metrics": {
+        "Accuracy": 0.7814052519517388,
+        "Precision": 0.5711206896551724,
+        "Recall": 0.7085561497326203,
+        "F1": 0.6324582338902148,
+        "ROC-AUC": 0.8476323335658373,
+        "Average Precision": 0.6617276522707167
+    },
+    "default_metrics": {
+        "Accuracy": 0.7814052519517388,
+        "Precision": 0.5730088495575221,
+        "Recall": 0.6925133689839572,
+        "F1": 0.6271186440677966,
+        "ROC-AUC": 0.8476323335658373,
+        "Average Precision": 0.6617276522707167
+    },
+    "business_impact": {
+        "Additional Churn Customers Identified": 6,
+        "Reduction in Missed Churn Customers": 6,
+        "False Negative Reduction (%)": 5.217391304347826,
+        "Additional False Alerts": 6
+    }
+}
